@@ -1,6 +1,6 @@
-# Mr LR
+# Likhith Reddy
 
-Likhith Reddy · CS @ Amrita, Coimbatore · '27
+CS @ Amrita, Coimbatore · '27
 
 building perception systems that run on small hardware.
 currently teaching a camera to remember what you *did*, not what you saw.
@@ -20,9 +20,9 @@ currently teaching a camera to remember what you *did*, not what you saw.
 ```
 python  go  rust  c  c++  java  typescript
 pytorch  mediapipe  yolo  react  next.js  fastapi  postgres  docker
-fedora · neovim · fish · tmux
+arch · neovim · fish · tmux
 ```
 
-[site](https://likhithreddy.vercel.app/) · [linkedin](https://www.linkedin.com/in/likhithreddys/) · [mail](mailto:slikhithreddy22@gmail.com)
+[my site](https://likhithreddy.vercel.app/) · [linkedin](https://www.linkedin.com/in/likhithreddys/) · [mail](mailto:slikhithreddy22@gmail.com)
 
-<sub>i use neovim, btw.</sub>
+i use neovim, arch btw.
